@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f7f7f7;
+}
+
+h1 {
+  color: #333;
+}
+
+#gameCanvas {
+  border: 3px solid #333;
+  background-color: #fff;
+  margin-top: 10px;
+}
+
+#score {
+  font-size: 1.2rem;
+  margin-top: 15px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  background-color: #333;
+  color: white;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #555;
+}
